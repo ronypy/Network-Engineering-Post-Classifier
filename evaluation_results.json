@@ -1,0 +1,13 @@
+{
+  "baseline_accuracy": 0.8955,
+  "finetuned_accuracy": 0.6957,
+  "improvement": -0.1999,
+  "test_set_size": 69,
+  "label_map": {
+    "rf_access": 0,
+    "routing": 1,
+    "transport": 2,
+    "switching": 3
+  },
+  "model": "distilbert-base-uncased"
+}
